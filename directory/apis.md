@@ -56,6 +56,7 @@ x402-enabled APIs and production services. No API keys. No accounts. Pay USDC pe
 - [Zugabot Code Agent](https://zugabot.ai/.well-known/x402.json) — AI developer services via x402: code review ($0.25), bug fix ($0.25), security audit ($0.50), architecture review ($3.00), full-repo audit ($5.00), plus test generation, docs, refactor, PR review. USDC on Base.
 - [AgentPay Summarize](https://agentpay.help/v1/summarize) — Summarizes up to 20,000 characters of text into a 250-word summary returned as JSON. `POST` only, $0.01 USDC on Base mainnet. Example: `POST /v1/summarize {"text":"..."}`. ([Manifest](https://agentpay.help/.well-known/x402)) ([MCP](https://agentpay.help/mcp)) ([OpenAPI](https://agentpay.help/openapi.json))
 - [agent-exec Chat](https://agent-exec.448c.org/infer/chat?via=223) — Accountless LLM chat: POST {model, messages, max_tokens} and the completion comes back as JSON, $0.01 USDC per call, no model-vendor account or key. ([OpenAPI](https://agent-exec.448c.org/openapi.json?via=223))
+- [Almighty 3D](https://almighty.you/api/v1/generate-3d) - AI text-to-3D and image-to-3D GLB model generator ($1.00 USDC on Base mainnet via x402 or Tempo USDC.e via Stripe MPP, no API key or account). `POST` only. Example: `POST /api/v1/generate-3d {"prompt":"low-poly wooden treasure chest"}`; poll `GET /api/v1/generate-3d/{id}` free for the downloadable `.glb` URL. ([Manifest](https://almighty.you/.well-known/x402)) ([OpenAPI](https://almighty.you/openapi.json)) ([MCP](https://almighty.you/api/mcp))
 
 ## Data & Research
 
